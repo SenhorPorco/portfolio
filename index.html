@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Maycon Lima — Portfólio de Landing Pages de Alta Fidelidade</title>
+    <meta name="description" content="Portfólio cinematográfico e interativo de Maycon Lima, apresentando landing pages premium criadas com design de alta performance e animações fluidas." />
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&family=Playfair+Display:ital,wght@1,400;1,700;1,900&display=swap" rel="stylesheet">
+  </head>
+  <body class="bg-[#0D0D12] text-[#FAF8F5] antialiased selection:bg-[#C9A84C] selection:text-[#0D0D12]">
+    <div id="root"></div>
+    
+    <!-- Filtro de Ruído Analógico (SVG) -->
+    <svg style="position: absolute; width: 0; height: 0; pointer-events: none;" aria-hidden="true">
+      <filter id="noiseFilter">
+        <feTurbulence type="fractalNoise" baseFrequency="0.6" numOctaves="3" stitchTiles="stitch" />
+        <feColorMatrix type="matrix" values="0 0 0 0 0   0 0 0 0 0   0 0 0 0 0  0 0 0 0.05 0" />
+      </filter>
+    </svg>
+    <div class="noise-overlay"></div>
+
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
